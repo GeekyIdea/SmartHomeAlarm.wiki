@@ -23,3 +23,6 @@ Configurazione con sensore **Pir HC-501**
 
 Configurazione con **sensore magnetico** porte
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Interruttore.jpg)
+
+Configurazione con **sirena esterna**
+![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Sirena.jpg)
