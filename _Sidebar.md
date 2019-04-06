@@ -2,11 +2,10 @@
 
 **Inizia**
 - [**Prerequisiti**](Prerequisiti)
-- [**Hardware Preparation**](Hardware-Preparation)
 - [**Upload**](Upload)
    * [**Upload**](Upload)
    * [**Upgrade**](Upgrade)
-- [**Primi Passi**](Initial-Configuration)
-- [**Tutorial**](Tutorials)
+- [**Primi Passi**](Configurazione-Iniziale)
+- [**Tutorial**](Tutorial)
 - [**FAQ**](FAQ)
 - [**Troubleshooting**](Troubleshooting)
