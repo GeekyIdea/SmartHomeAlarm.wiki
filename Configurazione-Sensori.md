@@ -4,10 +4,17 @@
 In questa schermata è possibile abilitare o disabilitare i sensori collegati al Wemos.
 I pin disponibili per il collegamento dei sensori vanno da **D0** a **D6**, l'uscita D7 è destinata **esclusivamente** all'attivazione o la disattivazione dell'allarme tramite Telecomando, mentre l'uscita D8 è destinata al relè della sirena.
 
-I pin dei sensori ammettono tre valori: Nessuno, High, Low.
+I pin dei sensori (da **D0** a **D6**) ammettono tre valori: Nessuno, High, Low.
 
 1. **Nessuno**: nessun sensore è collegato al pin. 
 2. **High**: il sensore in caso di allarme **eroga** una tensione pari a 3.3V sul pin a cui è collegato.
 3. **Low**: il sensore in caso di allarme **interrompe** una tensione pari a 3.3V sul pin a cui è collegato.
+
+Il pin D7 viene utilizzato per attivare l'allarme tramite telecomando o pulsante e segue le stesse regole dei sensori citati in alto.
+
+Il pin D8 è settato in modalità **OUTPUT** ed ammette tre valori: Nessuno, High, Low.
+1. **Nessuno**: nessun relè è collegato al pin. 
+2. **High**: in caso di allarme il pin **eroga** una tensione pari a 3.3V al modulo relè sul quale è collegato la sirena.
+3. **Low**: in caso di allarme il pin **interrompe** una tensione pari a 3.3V al modulo relè sul quale è collegato la sirena.
 
 # Esempi di collegamento
