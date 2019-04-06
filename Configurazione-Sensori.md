@@ -1,5 +1,5 @@
 # Configurazione Sensori
-![](https://github.com/GeekyIdea/SmartHomeAlarm/blob/master/img/Abilitazione%20Sensori.jpg)
+![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Abilitazione%20Sensori.jpg)
 
 In questa schermata è possibile abilitare o disabilitare i sensori collegati al Wemos.
 I pin disponibili per il collegamento dei sensori vanno da **D0** a **D6**, l'uscita D7 è destinata **esclusivamente** all'attivazione o la disattivazione dell'allarme tramite Telecomando, mentre l'uscita D8 è destinata al relè della sirena.
@@ -20,3 +20,6 @@ Il pin D8 è settato in modalità **OUTPUT** ed ammette tre valori: Nessuno, Hig
 # Esempi di collegamento
 Configurazione con sensore **Pir HC-501**
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Pir.jpg)
+
+Configurazione con **sensore magnetico** porte
+![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/blob/master/img/Esempio%20Interruttore.jpg)
