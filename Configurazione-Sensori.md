@@ -1,4 +1,4 @@
-# Configurazione Sensori
+# Abilitazione Sensori
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Abilitazione%20Sensori.jpg)
 
 In questa schermata è possibile abilitare o disabilitare i sensori collegati al Wemos.
@@ -29,3 +29,7 @@ Configurazione con **sirena esterna**:
 
 Configurazione **tipica**:
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Completo.jpg)
+
+# Configurazione Sensori
+![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Configurazione%20Sensori.jpg)
+In questa sezione della pagina è possibile modificare il nome del sensore ed assegnare il sensore ad una specifica zona dell'allarme.
