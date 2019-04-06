@@ -11,10 +11,18 @@ Questo metodo consente di eseguire il flashing del file .bin direttamente sul di
 1. Estrai l'archivio di esptool appena scaricato sul pc (per esempio in **C:\esptool**)
 2. Copia il .bin dell'allarme nella cartella **C:\esptool** e rinominalo in **allarme.bin**
 3. Apri il prompt dei comandi di Windows e digita
-> pip install pyserial
+```
+pip install pyserial
+```
 4. Digita il comando
->cd C:\esptool
+```
+cd C:\esptool
+```
 5. Digita il comando
->esptool.py --port COM3 erase_flash
+```
+esptool.py --port COM3 erase_flash
+```
 6. Digita il comando
->esptool.py --port COM3 --baud 115200 write_flash -fm dio -fs 4MB 0x00000 "C:\esptool\allarme.bin"
+```
+esptool.py --port COM3 --baud 115200 write_flash -fm dio -fs 4MB 0x00000 "C:\esptool\allarme.bin"
+```
