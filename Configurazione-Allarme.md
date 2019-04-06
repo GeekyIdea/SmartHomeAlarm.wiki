@@ -15,4 +15,4 @@ E' il tempo massimo in cui la sirena d'allarme potrà suonare (tra 1 e 999 secon
 # Ora di sistema
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Ora%20di%20Sistema.jpg)
 
-In questa schermata è possibile settare gli indirizzi dei server [ntp](https://www.ntppool.org/) che verranno utilizzati per sincronizzare l'orologio interno dell'allarme.
+In questa schermata è possibile settare gli indirizzi dei server [ntp](https://www.ntppool.org/) che verranno utilizzati per sincronizzare l'orologio interno dell'allarme. E' possibile inoltre settare il fuso orario in base alla propria locazione ed attivare o disabilitare l'ora legale (**DST**).
