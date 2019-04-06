@@ -6,7 +6,8 @@ Si raccomanda di aggiornare il firmware via pannello web. Questo metodo è dispo
 
 Ecco i passaggi per fare l'upgrade del firmware:
 
-1. Raggiungere l'allarme in locale al seguente indirizzo [myalarm.local](http://myalarm.local)
-2.
-3.
-4.
+1. Scarica l'ultimo bin di SmartHomeAlarm [disponibile](https://github.com/GeekyIdea/SmartHomeAlarm) 
+2. Raggiungere l'allarme in locale al seguente indirizzo [myalarm.local](http://myalarm.local)
+2. Clicca su [Aggiorna Firmware](http://myalarm.local/update?)
+3. Nella sezione **Aggiorna con file .bin** clicca su **Scegli File** e seleziona il bin di SmartHomeAlarm scaricato in precedenza
+4. Clicca su **Avvia Aggiornamento** ed attendere il completamento dell'operazione. Il tuo allarme ora è aggiornato.
