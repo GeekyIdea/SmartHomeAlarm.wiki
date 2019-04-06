@@ -18,14 +18,14 @@ Il pin D8 è settato in modalità **OUTPUT** ed ammette tre valori: Nessuno, Hig
 3. **Low**: in caso di allarme il pin **interrompe** una tensione pari a 3.3V al modulo relè sul quale è collegato la sirena.
 
 # Esempi di collegamento
-Configurazione con sensore **Pir HC-501**
+Configurazione con sensore **Pir HC-501**:
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Pir.jpg)
 
-Configurazione con **sensore magnetico** porte
+Configurazione con **sensore magnetico** porte:
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Interruttore.jpg)
 
-Configurazione con **sirena esterna**
+Configurazione con **sirena esterna**:
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Sirena.jpg)
 
-Configurazione tipica
+Configurazione **tipica**:
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Completo.jpg)
