@@ -22,4 +22,4 @@ Configurazione con sensore **Pir HC-501**
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Pir.jpg)
 
 Configurazione con **sensore magnetico** porte
-![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/blob/master/img/Esempio%20Interruttore.jpg)
+![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Interruttore.jpg)
