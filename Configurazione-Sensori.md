@@ -8,4 +8,6 @@ I pin dei sensori ammettono tre valori: Nessuno, High, Low.
 
 1. **Nessuno**: nessun sensore è collegato al pin. 
 2. **High**: il sensore in caso di allarme **eroga** una tensione pari a 3.3V sul pin a cui è collegato.
-3. **Low**: il sensore in caso di allarme **interrompe** una tensione pari a 3.3V sul pin a cui è collegato
+3. **Low**: il sensore in caso di allarme **interrompe** una tensione pari a 3.3V sul pin a cui è collegato.
+
+# Esempi di collegamento
