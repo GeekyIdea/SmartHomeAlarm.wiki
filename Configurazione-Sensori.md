@@ -19,4 +19,4 @@ Il pin D8 è settato in modalità **OUTPUT** ed ammette tre valori: Nessuno, Hig
 
 # Esempi di collegamento
 Configurazione con sensore **Pir HC-501**
-![](https://github.com/GeekyIdea/SmartHomeAlarm/blob/master/img/Esempio%20Pir.jpg)
+![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Pir.jpg)
