@@ -4,6 +4,8 @@
 In questa schermata è possibile abilitare o disabilitare i sensori collegati al Wemos.
 I pin disponibili per il collegamento dei sensori vanno da **D0** a **D6**, l'uscita D7 è destinata **esclusivamente** all'attivazione o la disattivazione dell'allarme tramite Telecomando, mentre l'uscita D8 è destinata al relè della sirena.
 
+**Tips:** Quando si attivano i pin (settandoli in High o Low) la stringa alfanumerica (Dx) posta di lato al nome sensore diventerà verde, in questo modo è possibile riconoscere con facilità lo stato dei pin in base ai colori (Verde = attivato, Rosso = disattivato).
+
 I pin dei sensori (da **D0** a **D6**) ammettono tre valori: Nessuno, High, Low.
 
 1. **Nessuno**: nessun sensore è collegato al pin. 
@@ -32,4 +34,5 @@ Configurazione **tipica**:
 
 # Configurazione Sensori
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Configurazione%20Sensori.jpg)
-In questa sezione della pagina è possibile modificare il nome del sensore ed assegnare il sensore ad una specifica zona dell'allarme.
+
+In questa schermata è possibile modificare il nome del sensore ed assegnare il sensore ad una o più specifiche zone dell'allarme.
