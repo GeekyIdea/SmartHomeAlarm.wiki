@@ -26,3 +26,6 @@ Configurazione con **sensore magnetico** porte
 
 Configurazione con **sirena esterna**
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Sirena.jpg)
+
+Configurazione tipica
+![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Esempio%20Completo.jpg)
