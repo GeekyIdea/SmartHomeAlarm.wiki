@@ -9,7 +9,7 @@ Da questa schermata è inoltre possibile settare la cadenza con cui l'allarme an
 
 Di default l'allarme controllerà i messaggi ogni 3 secondi, si **sconsiglia** di andare al disotto di questo valore.
 
-E' disponibile una guida per creare il proprio bot Telegram a questo indirizzo.
+E' disponibile una guida per creare il proprio bot Telegram a [questo indirizzo](https://github.com/GeekyIdea/SmartHomeAlarm/wiki/Bot-Telegram).
 
 
 # Utenti Bot Telegram Abilitati
