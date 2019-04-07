@@ -1,1 +1,1 @@
-[Home](https://github.com/GeekyIdea/SmartHomeAlarm) | [Wiki](https://github.com/GeekyIdea/SmartHomeAlarmwiki) | [Primi Passi](https://github.com/GeekyIdea/SmartHomeAlarm/wiki/Configurazione-Iniziale)
+[Home](https://github.com/GeekyIdea/SmartHomeAlarm) | [Wiki](https://github.com/GeekyIdea/SmartHomeAlarm/wiki) | [Primi Passi](https://github.com/GeekyIdea/SmartHomeAlarm/wiki/Configurazione-Iniziale)
