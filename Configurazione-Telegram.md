@@ -15,7 +15,7 @@ E' disponibile una guida per creare il proprio bot Telegram a questo indirizzo.
 # Utenti Bot Telegram Abilitati
 ![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/Utenti%20Telegram.jpg)
 
-Da questa schermata è possibile settare la privacy del proprio bot Telegram. Si **sconsiglia** fortemente di rendere il bot pubblico, in questa modalità **qualsiasi persona** a conoscenza del nickname del vostro bot potrà prendere il controllo del vostro allarme. 
+Da questa schermata è possibile settare la privacy del proprio bot Telegram. Si **sconsiglia** fortemente di rendere il bot pubblico, in questa modalità **qualsiasi persona** a conoscenza del nickname del vostro bot potrà prendere il controllo dell'allarme. 
 
 E' consigliabile pertanto inserire manualmente gli id utente Telegram abilitati a gestire la centrale d'allarme.
 
