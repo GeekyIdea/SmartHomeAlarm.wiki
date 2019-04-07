@@ -11,6 +11,3 @@ User: **root**
 Password: **toor**
 
 **N.B.** Per questioni di sicurezza **non è prevista** nessuna procedura per un eventuale recupero dell'username o della password dimenticata. Si consiglia pertanto di custodire con cura tali dati!
-
-
-**IMPORTANTE: non dimenticare USER E PASSWORD, cambia quelle di DEFAULT.**
