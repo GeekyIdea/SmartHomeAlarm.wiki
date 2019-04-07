@@ -15,4 +15,8 @@ A questo punto BotFather richiederà alcuni parametri per la configurazione iniz
 
 **ATTENZIONE** Il nickname **deve** necessariamente terminare con la parola **bot** (ad esempio PrimoTest_bot).
 
+![](https://raw.githubusercontent.com/GeekyIdea/SmartHomeAlarm/master/img/BotFather-2.jpg)
+
 Una volta scelto il nome finalmente il BotFather vi restituirà il token necessario per associare l'allarme con Telegram.
+
+Per configurare il bot Telegram sull'allarme [clicca qui](https://github.com/GeekyIdea/SmartHomeAlarm/wiki/Configurazione-Telegram).
