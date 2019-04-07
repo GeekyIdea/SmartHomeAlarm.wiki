@@ -20,7 +20,7 @@ l'attivazione/disattivazione dell'allarme parziale, ma in questo caso va selezio
 **ATTIVA ALLARME SCHEDULARE:** menù da utilizzare per l'attivazione/disattivazione dell'allarme schedulare (anche conosciuto come allarme orario), inoltre si ha la possibilità di selezionare il programma
 interessato.
 
-**CONFIGURAZIONE: **accedendo a questo menù potremo gestire la centrale per quanto riguarda la configurazione sotto i vari aspetti (elementi che approfondiremo in seguito).
+**CONFIGURAZIONE:** accedendo a questo menù potremo gestire la centrale per quanto riguarda la configurazione sotto i vari aspetti (elementi che approfondiremo in seguito).
 
 **INFORMAZIONI:** selezionando questo menù ci verranno restituite diverse informazioni riguardo lo stato della centralina (specifiche non sempre essenziali per l'utilizzo quotidiano).
 
