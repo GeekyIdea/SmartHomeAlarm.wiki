@@ -49,15 +49,17 @@ Il parametro **"Status"** può restituire i seguenti valori:
 ### Esempi
 Nei seguenti esempi il nome del topic usato è **topic-allarme**
 
-* **Attivare l'allarme totale** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"TOT"}` L'allarme visualizzerà lo stato al seguente topic `stat/topic-allarme/STATE`
+* **Attivare l'allarme totale** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"TOT"}` L'allarme visualizzerà lo stato al seguente topic `stat/topic-allarme/STATE`.
 
-* **Attivare l'allarme totale con esclusione sensori** Nel caso si voglia attivare l'allarme escludendo eventuali sensori già allarmati in fase di attivazione basterà semplicemente contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"EX-TOT"}`
+* **Attivare l'allarme totale con esclusione sensori** Nel caso si voglia attivare l'allarme escludendo eventuali sensori già allarmati in fase di attivazione basterà semplicemente contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"EX-TOT"}`.
 
-* **Attivare l'allarme parziale** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"PAR-x"}` dove **x** sta ad indicare l'id della zona che si vuole attivare. Per conoscere gli id di tutte le zone attivabili contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"LIST-ZONE"}`
+* **Attivare l'allarme parziale** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"PAR-x"}` dove **x** sta ad indicare l'id della zona che si vuole attivare. Per conoscere gli id di tutte le zone attivabili contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"LIST-ZONE"}`.
 
-* **Attivare l'allarme parziale con esclusione sensori** Nel caso si voglia attivare l'allarme escludendo eventuali sensori già allarmati in fase di attivazione basterà semplicemente contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"EX-PAR-x"}` dove **x** sta ad indicare l'id della zona che si vuole attivare. Per conoscere gli id di tutte le zone attivabili contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"ZONE"}`
+* **Attivare l'allarme parziale con esclusione sensori** Nel caso si voglia attivare l'allarme escludendo eventuali sensori già allarmati in fase di attivazione basterà semplicemente contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"EX-PAR-x"}` dove **x** sta ad indicare l'id della zona che si vuole attivare. Per conoscere gli id di tutte le zone attivabili contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"ZONE"}`.
 
-* **Attivare l'allarme schedulare** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"SCHED--x"}` dove **x** sta ad indicare l'id della zona che si vuole attivare. Per conoscere gli id di tutte le zone attivabili contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"LIST-SCHEDULE"}`
+* **Attivare l'allarme schedulare** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"SCHED--x"}` dove **x** sta ad indicare l'id della zona che si vuole attivare. Per conoscere gli id di tutte le zone attivabili contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"LIST-SCHEDULE"}`.
+
+* **Disattivare l'allarme** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"OFF"}` L'allarme visualizzerà lo stato al seguente topic `stat/topic-allarme/STATE`.
 
 ### Prefissi topic
 
