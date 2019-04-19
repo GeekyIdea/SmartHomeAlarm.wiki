@@ -6,7 +6,7 @@ In questa schermata è possibile modificare i parametri del protocollo [MQTT](ht
 
 **TLS** Spuntando questa opzione è possibile abilitare il protocollo TLS per avere una connessione sicura tra l'allarme e il broker MQTT.
 
-| Command | Description |
+| Parametro | Descrizione |
 | --- | --- |
 | `Host` | L'url o l'indirizzo IP del broker MQTT |
 | `Porta` | La porta utilizzata dal broker MQTT (0-65535)  (Default: **1883**)|
@@ -30,6 +30,21 @@ Il seguente esempio approfondirà cosa succede quando si invia un comando MQTT.
      ↳ stat/topic-allarme/RESULT → {"Time":"23:0:46D19-4-2019","Uptime":"0D0:6:21","Status":"TOT","Wifi":{"SSId":"LA_MIA_RETE","RSSI":100,"Mac":"00:11:22:33:44:55"}}
   ```
 In questo esempio possiamo vedere che è attivo l'allarme **Totale**
+
+Il parametro **"Status"** può restituire i seguenti valori:
+
+| Valore | Descrizione |
+| --- | --- |
+| `OFF` | L'allarme è disattivato  |
+| `SCHED-TOT` | Lo schedule ha attivato l'allarme totale |
+| `TOT` | L'allarme totale è attivato |
+| `SCHED-PAR` | Lo schedule ha attivato l'allarme parziale |
+| `PAR` | L'allarme parziale è attivato |
+| `TRIG` | L'allarme è triggerato: è stata rilevata un intrusione  |
+| `SCHED-TOT-ACT` | L'allarme schedulare sta attivando l'allarme totale  |
+| `SCHED-PAR-ACT` | L'allarme schedulare sta attivando l'allarme parziale  |
+| `TOT-ACT` | L'allarme totale è in attivazione  |
+| `PAR-ACT` | L'allarme parziale è in attivazione |
 
 ### Esempi
 Nei seguenti esempi il nome del topic usato è **topic-allarme**
