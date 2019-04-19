@@ -27,11 +27,27 @@ Il seguente esempio approfondirà cosa succede quando si invia un comando MQTT.
 * Chiedere alla centralina lo stato generale del sistema:
   ```java
   cmnd/topic-allarme/STATE ← 
-     ↳ stats/topic-allarme/RESULT → {"Time":"23:0:46D19-4-2019","Uptime":"0D0:6:21","Status":"TOT","Wifi":{"SSId":"LA_MIA_RETE","RSSI":100,"Mac":"00:11:22:33:44:55"}}
+     ↳ stat/topic-allarme/RESULT → {"Time":"23:0:46D19-4-2019","Uptime":"0D0:6:21","Status":"TOT","Wifi":{"SSId":"LA_MIA_RETE","RSSI":100,"Mac":"00:11:22:33:44:55"}}
   ```
 In questo esempio possiamo vedere che è attivo l'allarme **Totale**
 
 ### Esempi
 Nei seguenti esempi il nome del topic usato è **topic-allarme**
 
-* **Attivare allarme totale** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"TOT"}`
+* **Attivare l'allarme totale** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"TOT"}` L'allarme visualizzerà lo stato al seguente topic `stat/topic-allarme/STATE`
+
+* **Attivare l'allarme totale con esclusione sensori** Nel caso si voglia attivare l'allarme escludendo eventuali sensori già allarmati in fase di attivazione basterà semplicemente contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"EX-TOT"}`
+
+* **Attivare l'allarme parziale** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"PAR-x"}` dove **x** sta ad indicare l'id della zona che si vuole attivare. Per conoscere gli id di tutte le zone attivabili contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"LIST-ZONE"}`
+
+* **Attivare l'allarme parziale con esclusione sensori** Nel caso si voglia attivare l'allarme escludendo eventuali sensori già allarmati in fase di attivazione basterà semplicemente contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"EX-PAR-x"}` dove **x** sta ad indicare l'id della zona che si vuole attivare. Per conoscere gli id di tutte le zone attivabili contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"ZONE"}`
+
+* **Attivare l'allarme schedulare** Contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"SCHED--x"}` dove **x** sta ad indicare l'id della zona che si vuole attivare. Per conoscere gli id di tutte le zone attivabili contattare il topic `cmd/topic-allarme/STATE` ed inviare il seguente parametro `{"Status":"LIST-SCHEDULE"}`
+
+### Prefissi topic
+
+L'allarme usa 3 tipi diversi di prefissi per la formulazione del topic:
+
+* `cmd` - E' il prefisso usato per impartire comandi e richiedere gli eventuali stati
+* `stat` - E' il prefisso usato per visualizzare le varie statistiche dell'allarme
+* `tele` - E' il prefisso usato per i report di telemetria inviati ad intervalli di tempo regolari
