@@ -30,24 +30,24 @@ In questi esempi è possibile vedere alcune delle risposte che si ricevono quand
      ↳ stat/topic-allarme/RESULT → {"Time":"23:0:46D19-4-2019","Uptime":"0D0:6:21","Status":"TOT","Wifi":{"SSId":"LA_MIA_RETE","RSSI":100,"Mac":"00:11:22:33:44:55"}}
 
   cmnd/topic-allarme/TOT ← 
-     ↳ stat/topic-allarme/RESULT → {"Time":"22:6:8D21-4-2019","Status":"TOT","Zone":"","Schedule":"","Sensor":""}} 
-     ↳ stat/topic-allarme/RESULT → {"Time":"22:5:11D21-4-2019","SensorCount":"2","PreAlarmed":{"Sensore 3"}} //In caso di sensori già allarmati
+     ↳ stat/topic-allarme/ALARM → {"Time":"22:6:8D21-4-2019","Status":"TOT","Zone":"","Schedule":"","Sensor":""}} 
+     ↳ stat/topic-allarme/SENSOR → {"Time":"22:5:11D21-4-2019","SensorCount":"2","PreAlarmed":{"Sensore 3"}} //In caso di sensori già allarmati
 
   cmnd/topic-allarme/EX-TOT ← 
-     ↳ stat/topic-allarme/RESULT → {"Time":"22:6:8D21-4-2019","Status":"TOT","Zone":"","Schedule":"","Sensor":""}} 
+     ↳ stat/topic-allarme/ALARM → {"Time":"22:6:8D21-4-2019","Status":"TOT","Zone":"","Schedule":"","Sensor":""}} 
 
   cmnd/topic-allarme/PAR-0 ← 
-     ↳ stat/topic-allarme/RESULT → {"Time":"22:6:8D21-4-2019","Status":"PAR","Zone":"","Schedule":"","Sensor":""}} //In caso di sensori già allarmati
-     ↳ stat/topic-allarme/RESULT → {"Time":"22:5:11D21-4-2019","SensorCount":"2","PreAlarmed":{"Sensore 3"}} //In caso di sensori già allarmati
+     ↳ stat/topic-allarme/ALARM → {"Time":"22:6:8D21-4-2019","Status":"PAR","Zone":"","Schedule":"","Sensor":""}} 
+     ↳ stat/topic-allarme/SENSOR → {"Time":"22:5:11D21-4-2019","SensorCount":"2","PreAlarmed":{"Sensore 3"}} //In caso di sensori già allarmati
 
   cmnd/topic-allarme/EX-PAR-0 ← 
-     ↳ stat/topic-allarme/RESULT → {"Time":"22:6:8D21-4-2019","Status":"PAR","Zone":"","Schedule":"","Sensor":""}}
+     ↳ stat/topic-allarme/ALARM → {"Time":"22:6:8D21-4-2019","Status":"PAR","Zone":"","Schedule":"","Sensor":""}}
 
   cmnd/topic-allarme/SCHED-0 ← 
-     ↳ stat/topic-allarme/RESULT → {"Time":"22:15:54D21-4-2019","Status":"SCHED-TOT-ACT","Zone":"","Schedule":"Programma 0","Sensor":""}}
+     ↳ stat/topic-allarme/ALARM → {"Time":"22:15:54D21-4-2019","Status":"SCHED-TOT-ACT","Zone":"","Schedule":"Programma 0","Sensor":""}}
 
   cmnd/topic-allarme/OFF ← 
-     ↳ stat/topic-allarme/RESULT → {"Time":"22:14:55D21-4-2019","Status":"OFF","Zone":"","Schedule":"","Sensor":""}}
+     ↳ stat/topic-allarme/ALARM → {"Time":"22:14:55D21-4-2019","Status":"OFF","Zone":"","Schedule":"","Sensor":""}}
 
   ```
 
