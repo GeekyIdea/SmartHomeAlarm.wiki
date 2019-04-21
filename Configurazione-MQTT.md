@@ -22,7 +22,7 @@ Per inviare comandi e visualizzare le risposte avrai bisogno di un client [MQTT]
 I comandi MQTT vengono inviati alla centralina usando il seguente schema `cmd/%topic%/<COMANDO> <PARAMETRO>`
 
 ### Flusso dei comandi
-Il seguente esempio approfondirà cosa succede quando si invia un comando MQTT.
+In questi esempi è possibile vedere alcune delle risposte che si ricevono quando si invia un comando via MQTT.
 
 * Chiedere alla centralina lo stato generale del sistema:
   ```java
@@ -50,7 +50,6 @@ Il seguente esempio approfondirà cosa succede quando si invia un comando MQTT.
      ↳ stat/topic-allarme/RESULT → {"Time":"22:14:55D21-4-2019","Status":"OFF","Zone":"","Schedule":"","Sensor":""}}
 
   ```
-In questo esempio possiamo vedere che è attivo l'allarme **Totale**
 
 Il parametro **"Status"** può restituire i seguenti valori:
 
