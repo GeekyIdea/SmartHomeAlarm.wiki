@@ -9,6 +9,8 @@ _-Come posso personalizzare le notifiche Telegram inviate dalla centrale?_ **É 
 _-Possono essere apportate modifiche alla configurazione tramite bot Telegram?_ **No, le modifiche possono essere apportate unicamente da pagina Web.**
 
 _-Come posso capire se l'allarme é attivo o meno?_ **Vi sono 2 led collegati alla centrale che indicano lo stato ed eventuali errori.**
+
+_-Posso gestire l'allarme da remoto sfruttando unicamente la pagina web?_ **Certo, basta sbloccare la relativa porta dal pannello router.**
  
 
 Pagina in allestimento.
