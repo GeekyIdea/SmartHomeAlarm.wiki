@@ -12,5 +12,6 @@ _-Come posso capire se l'allarme é attivo o meno?_ **Vi sono 2 led collegati al
 
 _-Posso gestire l'allarme da remoto sfruttando unicamente la pagina web?_ **Certo, basta sbloccare la relativa porta dal pannello router.**
  
+_-Dove posso posizionare la centrale allarme?_ **Si consiglia un luogo sicuro e protetto da eventuali intrusioni, possibilmente luoghi isolati senza accessibilità dall'esterno.**
 
 Pagina in allestimento.
