@@ -26,8 +26,8 @@ In questi esempi è possibile vedere alcune delle risposte che si ricevono quand
 
 * Chiedere alla centralina lo stato generale del sistema:
   ```java
-  cmnd/topic-allarme/STATE ← 
-     ↳ stat/topic-allarme/RESULT → {"Time":"23:0:46D19-4-2019","Uptime":"0D0:6:21","Status":"TOT","Wifi":{"SSId":"LA_MIA_RETE","RSSI":100,"Mac":"00:11:22:33:44:55"}}
+  cmnd/topic-allarme/REPORT ← 
+     ↳ stat/topic-allarme/REPORT → {"Time":"23:0:46D19-4-2019","Uptime":"0D0:6:21","Status":"TOT","Wifi":{"SSId":"LA_MIA_RETE","RSSI":100,"Mac":"00:11:22:33:44:55"}}
 
   cmnd/topic-allarme/TOT ← 
      ↳ stat/topic-allarme/STATUS → {"Time":"22:6:8D21-4-2019","Status":"TOT","Zone":"","Schedule":"","Sensor":""}} 
