@@ -24,7 +24,6 @@ I comandi MQTT vengono inviati alla centralina usando il seguente schema `cmd/%t
 ### Flusso dei comandi
 In questi esempi è possibile vedere alcune delle risposte che si ricevono quando si invia un comando via MQTT.
 
-* Chiedere alla centralina lo stato generale del sistema:
   ```java
   cmnd/topic-allarme/REPORT ← 
      ↳ stat/topic-allarme/REPORT → {"Time":"23:0:46D19-4-2019","Uptime":"0D0:6:21","Status":"TOT","Wifi":{"SSId":"LA_MIA_RETE","RSSI":100,"Mac":"00:11:22:33:44:55"}}
