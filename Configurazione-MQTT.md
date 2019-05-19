@@ -68,6 +68,8 @@ Il parametro **"Status"** può restituire i seguenti valori:
 ### Esempi
 Nei seguenti esempi il nome del topic usato è **topic-allarme**
 
+* **Ricevere un report dello stato generale dell'allarme** Contattare il topic `cmd/topic-allarme/REPORT` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà lo stato generale della centralina al seguente topic `stat/topic-allarme/REPORT`.
+
 * **Attivare l'allarme totale** Contattare il topic `cmd/topic-allarme/TOT` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà lo stato al seguente topic `stat/topic-allarme/STATE`.
 
 * **Attivare l'allarme totale con esclusione sensori** Nel caso si voglia attivare l'allarme escludendo eventuali sensori già allarmati in fase di attivazione basterà semplicemente contattare il topic `cmd/topic-allarme/EX-TOT` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà lo stato al seguente topic `stat/topic-allarme/STATE`.
