@@ -49,7 +49,7 @@ In questi esempi è possibile vedere alcune delle risposte che si ricevono quand
      ↳ stat/topic-allarme/STATUS → {"Time":"22:14:55D21-4-2019","Status":"OFF","Zone":"","Schedule":"","Sensor":""}
 
   cmnd/topic-allarme/SENSOR ← 
-     ↳ stat/topic-allarme/SENSOR → {"Time":"22:4:19D21-5-2019","SensorCount":"1","PreAlarmed":}}
+     ↳ stat/topic-allarme/SENSOR → {"Time":"0:10:57D22-5-2019","SensorCount":1,"PreAlarmed":{}}
 
   cmnd/topic-allarme/LIST-SCHEDULE ← 
      ↳ stat/topic-allarme/LIST-SCHEDULE → {"Time":"23:59:10D21-5-2019","ScheduleName": {"Programma 0"},"ScheduleCount": 1}
