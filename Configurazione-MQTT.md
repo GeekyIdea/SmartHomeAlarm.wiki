@@ -93,6 +93,13 @@ Nei seguenti esempi il nome del topic usato è **topic-allarme**
 
 * **Disattivare l'allarme** Contattare il topic `cmd/topic-allarme/OFF` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà lo stato al seguente topic `stat/topic-allarme/REPORT`.
 
+* **Conoscere lo stato dei sensori** Contattare il topic `cmd/topic-allarme/SENSOR` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà lo stato dei sensorial seguente topic `stat/topic-allarme/SENSOR`.
+
+* **Conoscere le zone disponibili** Contattare il topic `cmd/topic-allarme/LIST-ZONE` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà le zone disponibili al seguente topic `stat/topic-allarme/LIST-ZONE`.
+
+* **Conoscere gli schedule disponibili** Contattare il topic `cmd/topic-allarme/LIST-SCHEDULE` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà gli schedule disponibili al seguente topic `stat/topic-allarme/LIST-SCHEDULE`.
+
+* **Visualizzare le informazioni del software** Contattare il topic `cmd/topic-allarme/INFO` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà le informazioni del software al seguente topic `stat/topic-allarme/INFO`.
 ### Prefissi topic
 
 L'allarme usa 3 tipi diversi di prefissi per la formulazione del topic:
