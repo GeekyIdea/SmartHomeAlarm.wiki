@@ -104,17 +104,17 @@ Nei seguenti esempi il nome del topic usato è **topic-allarme**
 ### Lista comandi mqtt
 | Comando | Risposta |
 | --- | --- |
-| `cmd/topic-allarme/REPORT` | stat/topic-allarme/REPORT  |
-| `cmd/topic-allarme/TOT` | stat/topic-allarme/STATUS |
-| `cmd/topic-allarme/EX-TOT` | stat/topic-allarme/STATUS |
-| `cmd/topic-allarme/PAR-x` | stat/topic-allarme/STATUS |
-| `cmd/topic-allarme/EX-PAR-x` | stat/topic-allarme/STATUS |
-| `cmd/topic-allarme/SCHED-x` | stat/topic-allarme/STATUS  |
-| `cmd/topic-allarme/OFF` | stat/topic-allarme/STATUS  |
-| `cmd/topic-allarme/SENSOR` | stat/topic-allarme/SENSOR  |
-| `cmd/topic-allarme/LIST-SCHEDULE` | stat/topic-allarme/LIST-SCHEDULE  |
-| `cmd/topic-allarme/LIST-ZONE` | stat/topic-allarme/LIST-ZONE |
-| `cmd/topic-allarme/INFO` | stat/topic-allarme/INFO |
+| `cmd/topic-allarme/REPORT` | `stat/topic-allarme/REPORT`  |
+| `cmd/topic-allarme/TOT` | `stat/topic-allarme/STATUS` |
+| `cmd/topic-allarme/EX-TOT` | `stat/topic-allarme/STATUS` |
+| `cmd/topic-allarme/PAR-x` | `stat/topic-allarme/STATUS` |
+| `cmd/topic-allarme/EX-PAR-x` | `stat/topic-allarme/STATUS` |
+| `cmd/topic-allarme/SCHED-x` | `stat/topic-allarme/STATUS`  |
+| `cmd/topic-allarme/OFF` | `stat/topic-allarme/STATUS`  |
+| `cmd/topic-allarme/SENSOR` | `stat/topic-allarme/SENSOR`  |
+| `cmd/topic-allarme/LIST-SCHEDULE` | `stat/topic-allarme/LIST-SCHEDULE`  |
+| `cmd/topic-allarme/LIST-ZONE` | `stat/topic-allarme/LIST-ZONE` |
+| `cmd/topic-allarme/INFO` | `stat/topic-allarme/INFO` |
 
 ### Prefissi topic
 
