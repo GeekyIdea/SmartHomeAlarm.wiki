@@ -100,6 +100,22 @@ Nei seguenti esempi il nome del topic usato è **topic-allarme**
 * **Conoscere gli schedule disponibili** Contattare il topic `cmd/topic-allarme/LIST-SCHEDULE` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà gli schedule disponibili al seguente topic `stat/topic-allarme/LIST-SCHEDULE`.
 
 * **Visualizzare le informazioni del software** Contattare il topic `cmd/topic-allarme/INFO` inviando un parametro vuoto o nel caso il broker non lo permettesse, inviare semplicemente come parametro un carattere qualsiasi. L'allarme visualizzerà le informazioni del software al seguente topic `stat/topic-allarme/INFO`.
+
+### Lista comandi mqtt
+| Comando | Risposta |
+| --- | --- |
+| `cmd/topic-allarme/REPORT` | stat/topic-allarme/REPORT  |
+| `cmd/topic-allarme/TOT` | stat/topic-allarme/STATUS |
+| `cmd/topic-allarme/EX-TOT` | stat/topic-allarme/STATUS |
+| `cmd/topic-allarme/PAR-x` | stat/topic-allarme/STATUS |
+| `cmd/topic-allarme/EX-PAR-x` | stat/topic-allarme/STATUS |
+| `cmd/topic-allarme/SCHED-x` | stat/topic-allarme/STATUS  |
+| `cmd/topic-allarme/OFF` | stat/topic-allarme/STATUS  |
+| `cmd/topic-allarme/SENSOR` | stat/topic-allarme/SENSOR  |
+| `cmd/topic-allarme/LIST-SCHEDULE` | stat/topic-allarme/LIST-SCHEDULE  |
+| `cmd/topic-allarme/LIST-ZONE` | stat/topic-allarme/LIST-ZONE |
+| `cmd/topic-allarme/INFO` | stat/topic-allarme/INFO |
+
 ### Prefissi topic
 
 L'allarme usa 3 tipi diversi di prefissi per la formulazione del topic:
