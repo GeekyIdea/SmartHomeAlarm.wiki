@@ -14,4 +14,6 @@ _-Posso gestire l'allarme da remoto sfruttando unicamente la pagina web?_ **Cert
  
 _-Dove posso posizionare la centrale allarme?_ **Si consiglia un luogo sicuro e protetto da eventuali intrusioni, possibilmente luoghi isolati senza accessibilità dall'esterno.**
 
+_-Posso gestire la centrale utilizzando unicamente la  pagina web?_ **Certamente, la gestione tramite bot Telegram non é essenziale.**
+
 Pagina in allestimento.
