@@ -4,8 +4,6 @@ In questa schermata è possibile modificare i parametri del protocollo [MQTT](ht
 
 **Abilita MQTT** Spuntando questa opzione è possibile abilitare il protocollo MQTT
 
-**TLS** Spuntando questa opzione è possibile abilitare il protocollo TLS per avere una connessione sicura tra l'allarme e il broker MQTT.
-
 | Parametro | Descrizione |
 | --- | --- |
 | `Host` | L'url o l'indirizzo IP del broker MQTT |
