@@ -73,6 +73,9 @@ Il parametro **"Status"** può restituire i seguenti valori:
 | `SCHED-PAR-ACT` | L'allarme schedulare sta attivando l'allarme parziale  |
 | `TOT-ACT` | L'allarme totale è in attivazione  |
 | `PAR-ACT` | L'allarme parziale è in attivazione |
+| `PANIC` | L'allarme antipanico è stato triggerato |
+| `JAMMER` | L'allarme antijammer è stato triggerato |
+| `TAMPER` | L'allarme antitamper è stato triggerato |
 
 ### Esempi
 Nei seguenti esempi il nome del topic usato è **topic-allarme**
