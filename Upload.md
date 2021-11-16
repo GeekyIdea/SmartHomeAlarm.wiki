@@ -31,7 +31,7 @@ esptool.py --port COM3 --baud 115200 write_flash -fm dio -fs 4MB 0x00000 "C:\esp
 In alternativa al metodo elencato in precedenza puoi fare l'upload del bin con NodeMCU Falsher.
 
 1. Scarica l'ultimo bin di SmartHomeAlarm [disponibile](https://github.com/GeekyIdea/SmartHomeAlarm) 
-1. Scarica l'ultima versione disponibile di [NodeMCU Flasher](https://github.com/nodemcu/nodemcu-flasher/blob/master/Win64/Release/ESP8266Flasher.exe)
+1. Scarica l'ultima versione disponibile di [NodeMCU Flasher](https://github.com/nodemcu/nodemcu-flasher/raw/master/Win64/Release/ESP8266Flasher.exe)
 3. Collega il Wemos al pc ed installa i seguenti [driver](https://github.com/GeekyIdea/SmartHomeAlarm/raw/master/bin/ch341ser_win_3.5.zip)
 4. Individua la porta COM assegnata al Wemos (negli esempi utilizzeremo la porta COM3)
 5. Dalla pagina _Operation_ di NodeMCU Flasher selezionare la porta COM3
