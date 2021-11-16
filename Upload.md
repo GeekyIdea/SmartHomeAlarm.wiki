@@ -38,5 +38,5 @@ In alternativa al metodo elencato in precedenza puoi fare l'upload del bin con N
 ![](https://github.com/GeekyIdea/SmartHomeAlarm/blob/master/img/Selezione%20Porta%20Com.jpg)
 6. Dalla pagina _Config_ cliccare sulla chiave inglese presente nella prima riga e selezionare il file SmartHomeAlarm.bin
 ![](https://github.com/GeekyIdea/SmartHomeAlarm/blob/master/img/Selezione%20Bin.jpg)
-7. Ritorna alla pagina _Operation_ e clicca sul tasto _Flash(F)_, al termine della procedura che durerà alcuni minuti, se tutto è andato per il meglio vi ritroverete una spunta verde, in basso sulla sinistra.
+7. Ritorna alla pagina _Operation_ e clicca sul tasto _Flash(F)_. Al termine della procedura, che durerà alcuni minuti, se tutto è andato per il meglio vi ritroverete una spunta verde, in basso sulla sinistra.
 ![](https://github.com/GeekyIdea/SmartHomeAlarm/blob/master/img/Flash%20Effettuato.jpg)
